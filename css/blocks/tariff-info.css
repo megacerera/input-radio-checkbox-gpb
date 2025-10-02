@@ -1,0 +1,43 @@
+.tariff-info {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 0 10px 23px ;
+    align-items: flex-start;
+    align-content: stretch;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    flex-grow: 1;
+    
+}
+
+.info-item__count {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28.8px;
+    text-align: center;
+    color: #343033;
+}
+
+.info-item__amount {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18.2px;
+    text-align: center;
+    color: #343033;
+}
+
+.divider {
+    width: 2px;
+    height: 34px;
+    background-color: #999899;
+    margin: 6px 0 0;
+    padding: 0;
+    align-self: self-start;
+
+}

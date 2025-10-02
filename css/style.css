@@ -1,0 +1,24 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/container.css";
+@import "global/visually-hidden.css";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/header.css";
+@import "blocks/footer.css";
+@import "blocks/btn.css";
+@import "blocks/custom-radio-payment.css";
+@import "blocks/tariff-info.css";
+@import "blocks/tariff-selection.css";
+@import "blocks/custom-input.css";
+@import "blocks/custom-checkbox.css";
+@import "blocks/form-order.css";
+@import "blocks/form-step.css";
+@import "blocks/form.css";
+@import "blocks/form-bottom.css";
+@import "blocks/protect.css";
+@import "blocks/order-sim.css";
+@import "blocks/tariff.css";

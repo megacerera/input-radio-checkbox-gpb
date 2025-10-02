@@ -1,0 +1,15 @@
+.order-sim {
+    display: block;
+    align-self: center;
+    margin: 0 56px 100px;
+    width: 100%;
+}
+
+.order-sim__head {
+    text-align: center;
+    font-weight: 600;
+    font-size: 44px;
+    line-height: 52.8px;
+    letter-spacing: 0em;
+    margin: 0 auto 40px;
+}

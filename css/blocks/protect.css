@@ -1,0 +1,22 @@
+.protect__text {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14.4px;
+    letter-spacing: 0em;
+    color: #858385;
+    margin: 0;
+    padding: 0;
+}
+.protect__text-condition {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 14.4px;
+    letter-spacing: 0em;
+    color: #239DD6;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.protect__text-condition:hover {
+    color: #9D1881;
+}

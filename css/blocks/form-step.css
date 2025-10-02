@@ -1,0 +1,58 @@
+.form-step {
+    display: grid;
+    grid-template-columns: auto 14px auto 16px auto 16px auto 23px auto 22px auto 41px auto;
+    justify-items: stretch;
+    padding: 0 4px;
+    margin: 0 0 36px;
+    width: 100%;
+}
+
+.form-step__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    justify-self: stretch;
+}
+
+.form-step__point {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16.1px;
+    letter-spacing: 0.02em;
+    color: #858385;
+    padding: 4px 14px;
+    border-radius: 60px;
+    background-color: #F0F0F0;
+    margin: 0;
+}
+
+.form-step__point--color {
+    color: #FFFFFF;
+    background-color: #239DD6;
+}
+
+.form-step__depoint {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 16.1px;
+    letter-spacing: 0em;
+    color: #858385;
+    margin: 0;
+    padding: 0;
+}
+
+.form-step__depoint--color {
+    color: #343033;
+}
+
+.spacer {
+    width: 86px;
+    height: 2px;
+    margin: 0;
+    padding: 0;
+    background-color: #F0F0F0;
+    align-self: center;
+    justify-self: center;
+}
